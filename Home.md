@@ -20,6 +20,29 @@ El desarrollo de la solución consta de dos elementos principales que trabajan e
 
 ---------
 
+## Hardware y software utilizados
+
+Para el desarrollo e implementación del proyecto se utilizaron los siguientes recursos tecnológicos:
+
+### Hardware
+
+| Componente | Función |
+|---|---|
+| UFACTORY Lite 6 | Brazo robótico de seis grados de libertad encargado de la manipulación y ensamblaje de las piezas. |
+| Raspberry Pi 5 | Sistema embebido utilizado para la adquisición de imágenes mediante la cámara. |
+| Cámara Logitech C270 | Captura de imágenes del tablero y las piezas del rompecabezas. |
+| Computadora | Procesamiento de imágenes, ejecución de algoritmos y control del brazo robótico. |
+
+### Software
+
+| Herramienta | Función |
+|---|---|
+| MATLAB | Códigos de visión computacional y control robótico. |
+| Python | Lenguaje de programación donde se realiza el entorno de ejecución para la comunicación con el brazo robótico. |
+| ThingSpeak | Plataforma IoT utilizada para el almacenamiento y transferencia de coordenadas y ángulos de rotación. |
+
+--------
+
 ## Índice de la Wiki
 
 * **[Home](Home)** — Visión general y arquitectura del proyecto.
