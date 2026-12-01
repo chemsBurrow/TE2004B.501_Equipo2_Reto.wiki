@@ -17,3 +17,14 @@ El desarrollo de la solución consta de dos elementos principales que trabajan e
 2. **Visión computacional y comunicación ('Raspberry Pi 5' + 'MATLAB' + 'ThingSpeak'):**
    * Encargado del procesamiento de imágenes, identificación de las piezas, cálculo de coordenadas y el ángulo de rotación. 
    * Transmisión de datos para el control del brazo robótico. 
+
+---------
+
+## Equipo de Desarrollo
+
+* **[Juliana López Carbonell - A01739515]**
+* **[Santiago Alejandro Muradáz Ramírez - A01739610]** 
+* **[Adolfo Rodríguez Rodriguez - A01739189]** 
+
+**Materia:** [Diseño de sistemas embebidos avanzados (Gpo 501)]  
+**Repositorio:** 
