@@ -15,5 +15,5 @@ El desarrollo de la solución consta de dos elementos principales que trabajan e
    * Entre estas se encuentran: aproximación, agarre, traslado, rotación y locación. 
 
 2. **Visión computacional y comunicación ('Raspberry Pi 5' + 'MATLAB' + 'ThingSpeak'):**
-   * Encargado del procesamiento de imágenes identificación de las piezas, cálculo de coordenadas y el ángulo de rotación. 
+   * Encargado del procesamiento de imágenes, identificación de las piezas, cálculo de coordenadas y el ángulo de rotación. 
    * Transmisión de datos para el control del brazo robótico. 
