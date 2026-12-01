@@ -10,10 +10,10 @@ En este caso, el equipo decidió abordar la resolución de un rompecabezas de si
 
 El desarrollo de la solución consta de dos elementos principales que trabajan en conjunto: 
 
-1. ** Movimiento del Brazo (MATLAB + xArm Python SDK)**
+1. **Movimiento del Brazo ('MATLAB' + 'xArm Python SDK'):**
    * Encargado de controlar las mecánicas del brazo. 
    * Entre estas se encuentran: aproximación, agarre, traslado, rotación y locación. 
 
-2. ** Visión computacional y comunicación (Raspberry Pi 5 + MATLAB + ThingSpeak)**
+2. **Visión computacional y comunicación ('Raspberry Pi 5' + 'MATLAB' + 'ThingSpeak'):**
    * Encargado del procesamiento de imágenes identificación de las piezas, cálculo de coordenadas y el ángulo de rotación. 
    * Transmisión de datos para el control del brazo robótico. 
