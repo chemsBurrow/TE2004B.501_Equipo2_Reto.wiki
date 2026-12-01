@@ -16,7 +16,11 @@ El desarrollo de la solución consta de dos elementos principales que trabajan e
 
 2. **Visión computacional y comunicación ('Raspberry Pi 5' + 'MATLAB' + 'ThingSpeak'):**
    * Encargado del procesamiento de imágenes, identificación de las piezas, cálculo de coordenadas y el ángulo de rotación. 
-   * Transmisión de datos para el control del brazo robótico. 
+   * Transmisión de datos para el control del brazo robótico.
+
+### Diagrama de la arquitectura del sistema
+
+El siguiente diagrama representa la integración de los componentes de hardware y software, así como el flujo de información entre los subsistemas que conforman la solución. 
 
 ---------
 
