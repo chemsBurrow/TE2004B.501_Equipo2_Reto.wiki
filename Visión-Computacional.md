@@ -71,12 +71,6 @@ La información se distribuye en seis campos:
 
 ThingSpeak funciona como intermediario entre los dos subsistemas, permitiendo que el código de control del brazo recupere los datos generados por el algoritmo de visión computacional.
 
-## Diagrama de flujo
-
-El siguiente diagrama representa las etapas de adquisición, procesamiento de imágenes, cálculo de coordenadas y transmisión de datos.
-
-Falta el diagrama de flujo
-
 ## Código fuente
 
 El algoritmo de visión computacional y comunicación se encuentra implementado en el archivo `rasp.m`, disponible en el repositorio del proyecto.
