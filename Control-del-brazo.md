@@ -61,10 +61,6 @@ El brazo regresa a una posición de reposo preestablecida y se finaliza la conex
 | Yaw inicial | 0° |
 | Articulación utilizada para la rotación | J6 |
 
-## Diagrama de flujo
-
-Falta agregar el diagrama.
-
 ## Código fuente
 
 El algoritmo de control se encuentra implementado en el archivo `brazo.m`, disponible en el repositorio del proyecto.
