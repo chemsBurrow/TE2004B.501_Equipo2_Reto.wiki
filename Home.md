@@ -22,7 +22,7 @@ El desarrollo de la solución consta de dos elementos principales que trabajan e
 
 El siguiente diagrama representa la integración de los componentes de hardware y software, así como el flujo de información entre los subsistemas que conforman la solución. 
 
-![Arquitectura del sistema](https://github.com/chemsBurrow/TE2004B.501_Equipo2_Reto/blob/9891841add8ed769b41eb393f4f5bafda43fddeb/Captura%20de%20pantalla%202026-12-01%20003752.png?raw=true)
+![Arquitectura del sistema](https://github.com/chemsBurrow/TE2004B.501_Equipo2_Reto/blob/bd454a4e6d91efab5b44a9d03058c00dc943e798/Captura%20de%20pantalla%202026-12-03%20085941.png)
 
 *Figura 1. Arquitectura general del sistema. Elaboración propia.*
 
