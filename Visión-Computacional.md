@@ -73,7 +73,7 @@ ThingSpeak funciona como intermediario entre los dos subsistemas, permitiendo qu
 
 ### Graficas de ThingSpeak
 
-![alt](url)
+![alt](https://github.com/chemsBurrow/TE2004B.501_Equipo2_Reto/blob/e6fc8e4008b62e549a4002eeb66e9b1e441e374f/thingspeak.jpeg)
 
 ## Código fuente
 
