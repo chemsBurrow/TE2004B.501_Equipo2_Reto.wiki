@@ -56,7 +56,6 @@ Para el desarrollo e implementación del proyecto se utilizaron los siguientes r
 * **[Home](Home)** — Visión general y arquitectura del proyecto.
 * **[Control y movimiento del brazo robótico](Control-y-movimiento-del-brazo-robótico)** — Librerías, algoritmo de control y secuencia de movimientos para el ensamblaje de las piezas. *(Próximamente)*
 * **[Visión computacional y comunicación](Visión-computacional-y-comunicación)** — Procesamiento de imágenes, algoritmo de resolución del rompecabezas y comunicación de datos mediante ThingSpeak. *(Próximamente)*
-* **[Resultados y conclusiones](Resultados-y-Conclusiones)** — Pruebas de funcionamiento, resultados obtenidos, limitaciones y oportunidades de mejora. *(Próximamente)*
 
 ---------
 
