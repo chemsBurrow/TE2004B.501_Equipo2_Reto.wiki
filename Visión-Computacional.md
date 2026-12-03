@@ -1,4 +1,4 @@
-# Visión computacional y comunicación
+# Visión computacional y Comunicación
 
 Este subsistema se encarga de identificar las piezas del rompecabezas mediante técnicas de visión computacional y determinar las coordenadas y ángulos de rotación necesarios para su ensamblaje.
 
