@@ -49,7 +49,7 @@ Esta secuencia se repite hasta colocar todas las piezas del lote recibido.
 El brazo regresa a una posición de reposo preestablecida y se finaliza la conexión con el robot. 
 
 Se adjunta link de video demostrativo de como opera la solución final. 
-https://youtu.be/lPwCSijJIGM
+https://www.youtube.com/watch?v=FlyE0tX7lJA
 
 ## Parámetros de movimiento
 
