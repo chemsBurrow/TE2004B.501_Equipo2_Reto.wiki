@@ -64,4 +64,3 @@ https://youtu.be/lPwCSijJIGM
 
 ## Código fuente
 
-El algoritmo de control se encuentra implementado en el archivo `brazo.m`, disponible en el repositorio del proyecto.
