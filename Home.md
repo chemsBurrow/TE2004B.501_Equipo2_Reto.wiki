@@ -66,4 +66,3 @@ Para el desarrollo e implementación del proyecto se utilizaron los siguientes r
 * **[Adolfo Rodríguez Rodriguez - A01739189]** 
 
 **Materia:** [Diseño de sistemas embebidos avanzados (Gpo 501)]  
-**Repositorio:** 
