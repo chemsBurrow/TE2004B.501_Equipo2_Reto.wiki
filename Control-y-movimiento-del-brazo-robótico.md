@@ -46,7 +46,10 @@ Esta secuencia se repite hasta colocar todas las piezas del lote recibido.
 
 ### 5. Finalización
 
-El brazo regresa a una posición de reposo preestablecida y se finaliza la conexión con el robot.
+El brazo regresa a una posición de reposo preestablecida y se finaliza la conexión con el robot. 
+
+Se adjunta link de video demostrativo de como opera la solución final. 
+https://youtu.be/lPwCSijJIGM
 
 ## Parámetros de movimiento
 
