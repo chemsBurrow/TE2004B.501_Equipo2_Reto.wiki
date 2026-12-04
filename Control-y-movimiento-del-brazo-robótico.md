@@ -64,7 +64,10 @@ https://youtu.be/lPwCSijJIGM
 
 ## Código fuente
 
-`%{
+El siguiente código corresponde al archivo `brazo.m`, encargado del control y movimiento del brazo robótico UFACTORY Lite 6.
+
+```matlab
+%{
  * Archivo: brazo.m
  * Descripción: Controla el brazo robótico UFACTORY Lite 6 mediante
  * MATLAB y el xArm Python SDK para el ensamblaje del
@@ -208,4 +211,6 @@ pause(0.5);
 
 arm.disconnect();
 fprintf('¡Ensamblaje completado!\n');
-`
+
+```
+
